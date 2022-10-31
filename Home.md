@@ -38,3 +38,10 @@ Stakeholder(스테이크홀더)라는 단어의 어원은 말뚝(Stake)을 가�
 운영 환경과 거의 동일한 환경을 만들어 놓고, 운영환경으로 이전하기 전에, 여러 가지 비 기능적인 부분 (Security, 성능, 장애등)을 검증하는 환경이다.
 `
 
+
+
+# JIRA , Confluence
+업무 흐름(work flow) 을 관리할 때는 JIRA 를, 
+문서 기반 협업을 할 때는 Confluence 를 사용
+
+
